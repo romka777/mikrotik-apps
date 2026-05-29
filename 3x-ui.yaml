@@ -1,0 +1,9 @@
+name: 3x-ui
+category: networking
+services:
+  app:
+    image: 'ghcr.io/mhsanaei/3x-ui'
+    restart: unless-stopped
+    volumes:
+      - cert:/root/cert
+      - db:/etc/x-ui

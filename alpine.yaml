@@ -1,0 +1,9 @@
+name: alpine
+category: os
+services:
+  app:
+    image: 'docker.io/library/alpine'
+    restart: unless-stopped
+    command: /usr/bin/tail -f /dev/null
+
+
