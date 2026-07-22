@@ -10,3 +10,5 @@ services:
       SERVER: https://example.com
       INTERFACE_NAME: vpn0
       OC_OPTIONS: '--servercert pin-sha256:SERVER_HASH'
+    healthcheck:
+      test: ["CMD", "ping", "-c", "1", "192.168.21.1"]
