@@ -1,0 +1,7 @@
+name: dnsproxy
+category: networking
+services:
+  app:
+    image: 'docker.io/wiktorbgu/dnsproxy-mikrotik:latest'
+    restart: unless-stopped
+    command: --upstream=https://d.sadam.ru/dns-query --listen=0.0.0.0 --port=53 --cache
